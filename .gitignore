@@ -1,0 +1,5 @@
+deps/
+build-*/
+*.exe
+*.dll
+*.7z
